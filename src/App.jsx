@@ -3,12 +3,13 @@ import { LanguageProvider } from "./context/LanguageContext";
 import Home from "./components/Pages/Home";
 import About from "./components/Pages/About";
 import Contact from "./components/Pages/Contact";
-import Details from "./components/Pages/Details";
+
 import RootLayout from "./Layout/RootLayout";
 import CardInformation, {
   initialData,
 } from "./components/Card/CardInformation";
 import CardInformationDetail from "./components/Card/CardInformationDetail";
+import Purpose from "./components/Pages/Purpose";
 const routerdom = createBrowserRouter([
   {
     path: "/",
@@ -30,6 +31,10 @@ const routerdom = createBrowserRouter([
       {
         path: "contact",
         element: <Contact />,
+      },
+      {
+        path: "purpose",
+        element: <Purpose />,
       },
       {
         path: "card",
